@@ -1,0 +1,9 @@
+{
+  "discordChannelId": "ID_DU_SALON_DISCORD",
+  "youtubeChannels": [
+    {
+      "name": "Nom du créateur",
+      "channelId": "ID_DE_LA_CHAINE_YOUTUBE"
+    }
+  ]
+}
